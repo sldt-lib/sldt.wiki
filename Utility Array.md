@@ -1,4 +1,4 @@
-# Array utils
+## Usage
 
 Module: `sldt/utilsArray`
 Each function is imported as an import member (there is no default export)
@@ -6,6 +6,8 @@ Each function is imported as an import member (there is no default export)
 ```javascript
 import { isArray } from "sldt/utilsArray";
 ```
+
+## Functions
 
 ### is Array
 

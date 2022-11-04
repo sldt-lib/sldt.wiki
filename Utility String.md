@@ -1,4 +1,4 @@
-# String utils
+# Usage
 
 Module: `sldt/utilsString`
 Each function is imported as an import member (there is no default export)
@@ -6,6 +6,8 @@ Each function is imported as an import member (there is no default export)
 ```javascript
 import { generateUUID } from "sldt/utilsString";
 ```
+
+## Functions
 
 ### Generate UUID
 
