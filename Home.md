@@ -3,5 +3,5 @@
 Content:
 
 - Utility Functions
-  - [String](./Utility_String.md)
-  - [Array](./Utility_Array.md)
+  - [String](./Utility String.md)
+  - [Array](./Utility  Array.md)
