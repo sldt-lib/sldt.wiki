@@ -33,6 +33,27 @@ if (isNumber(response)) {
 }
 ```
 
+### Check if value is function
+
+A shortcut for `typeof value === "function"`. Returns `true` if var is a number. Useful if you accept a callback from somewhere and need to check that you received a function.
+
+```typescript
+function isFunction(probableFunction: any): boolean
+```
+
+*In fact, returns typescript's `value is function`, such notation helps in if clauses, because embedded IDE tools will recognize it and hint you with string methods.*
+
+```javascript
+@api visibleValueTransform;
+
+get showValue() {
+    if (isFunction(this.visibleValueTransform)) {
+        return this.visibleValueTransform(this.value);
+    }
+    return this.value
+}
+```
+
 ### Check that the value is an object (and not null)
 
 ```typescript
