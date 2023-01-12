@@ -1,4 +1,4 @@
-# Usage
+## Usage
 
 Module: `sldt/utilsObject`
 Each function is imported as an import member (there is no default export)
